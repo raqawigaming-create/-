@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>إعدادات - مصاريفي</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-container": "#003d88",
+                        "primary": "#006e2f",
+                        "secondary-fixed": "#ffdad7",
+                        "surface-container": "#e5eeff",
+                        "on-surface": "#0b1c30",
+                        "on-tertiary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "on-background": "#0b1c30",
+                        "on-secondary": "#ffffff",
+                        "on-surface-variant": "#3d4a3d",
+                        "outline": "#6d7b6c",
+                        "surface-tint": "#006e2f",
+                        "on-secondary-container": "#fffbff",
+                        "inverse-on-surface": "#eaf1ff",
+                        "surface-container-highest": "#d3e4fe",
+                        "primary-fixed": "#6bff8f",
+                        "on-error-container": "#93000a",
+                        "error-container": "#ffdad6",
+                        "outline-variant": "#bccbb9",
+                        "surface-container-low": "#eff4ff",
+                        "surface-bright": "#f8f9ff",
+                        "on-error": "#ffffff",
+                        "on-tertiary-fixed-variant": "#004395",
+                        "primary-container": "#22c55e",
+                        "on-tertiary-fixed": "#001a42",
+                        "inverse-surface": "#213145",
+                        "tertiary-container": "#82abff",
+                        "on-secondary-fixed-variant": "#930013",
+                        "secondary-fixed-dim": "#ffb3ad",
+                        "on-secondary-fixed": "#410004",
+                        "surface-container-high": "#dce9ff",
+                        "on-primary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-fixed": "#d8e2ff",
+                        "on-primary-fixed": "#002109",
+                        "tertiary": "#005ac2",
+                        "on-primary-fixed-variant": "#005321",
+                        "surface-dim": "#cbdbf5",
+                        "primary-fixed-dim": "#4ae176",
+                        "secondary": "#b61722",
+                        "surface": "#f8f9ff",
+                        "tertiary-fixed-dim": "#adc6ff",
+                        "secondary-container": "#da3437",
+                        "surface-variant": "#d3e4fe",
+                        "background": "#f8f9ff",
+                        "inverse-primary": "#4ae176",
+                        "on-primary-container": "#004b1e"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "16px",
+                        "card-padding": "16px",
+                        "stack-gap": "12px",
+                        "unit": "4px",
+                        "container-margin": "20px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Plus Jakarta Sans", "sans-serif"],
+                        "headline-lg": ["Plus Jakarta Sans", "sans-serif"],
+                        "body-lg": ["Plus Jakarta Sans", "sans-serif"],
+                        "headline-md": ["Plus Jakarta Sans", "sans-serif"],
+                        "label-sm": ["Plus Jakarta Sans", "sans-serif"],
+                        "label-md": ["Plus Jakarta Sans", "sans-serif"],
+                        "body-md": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["36px", { "lineHeight": "44px", "fontWeight": "700" }],
+                        "display-lg-mobile": ["32px", { "lineHeight": "40px", "fontWeight": "700" }],
+                        "headline-lg": ["28px", { "lineHeight": "36px", "fontWeight": "700" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "body-lg-mobile": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "headline-md-mobile": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+                        "label-sm-mobile": ["11px", { "lineHeight": "14px", "fontWeight": "500" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "fontWeight": "500" }],
+                        "label-md-mobile": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "body-md-mobile": ["14px", { "lineHeight": "20px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background antialiased md:hidden pb-24">
+<!-- TopAppBar -->
+<header class="bg-background dark:bg-background text-primary dark:text-primary-fixed font-headline-md text-headline-md-mobile w-full top-0 sticky flat no shadows transition-all duration-200 active:scale-95 flex flex-row-reverse justify-between items-center px-container-margin py-unit w-full z-40">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-3xl" data-icon="settings">settings</span>
+<h1 class="font-display-lg text-display-lg-mobile text-primary dark:text-primary-fixed">الإعدادات</h1>
+</div>
+<div class="w-10 h-10 rounded-full bg-surface-container overflow-hidden flex-shrink-0 border border-outline-variant">
+<img alt="Profile" class="w-full h-full object-cover" data-alt="A professional portrait of an arab man, smiling slightly, wearing modern business casual attire. The lighting is soft and flattering, typical of a high-quality studio shot. The background is a subtle gradient, ensuring focus remains on the subject. Minimalist, modern aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPSJdUUmUJkcNKgeqDN_wa9JFvvZTv7eYnBnkBfkq8b2_qsde2A4k78nka08zO7XeEIKb5fKt2LCXAtup2IJN2SNmviOP77cfHFFKvSbjAqD0F5x5IMKIOpJArRM-KaRoKdNWkjAo5AUBZU_FQrJlsJaxZUwQQoykBJaOpG9R2h3YbctRoN63UK7xpYRt4p31ZhSU8179o77WDDqG-ZGDgWWNGURVUYn1j_3MRvlS-wxW7QVrPQoD5"/>
+</div>
+</header>
+<!-- Main Content -->
+<main class="px-container-margin py-6 space-y-8 max-w-lg mx-auto">
+<!-- Account Section -->
+<section>
+<h2 class="font-label-md text-label-md-mobile text-on-surface-variant mb-3 px-2">الحساب</h2>
+<div class="bg-surface-container-lowest rounded-xl shadow-[0_2px_8px_0_rgba(0,0,0,0.05)] overflow-hidden">
+<div class="flex items-center justify-between p-4 border-b border-surface-variant hover:bg-surface-container-low transition-colors active:bg-surface-variant cursor-pointer">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="payments">payments</span>
+</div>
+<div>
+<p class="font-body-md text-body-md-mobile font-semibold">العملة</p>
+<p class="font-label-sm text-label-sm-mobile text-on-surface-variant">الليرة السورية (SYP)</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="chevron_left">chevron_left</span>
+</div>
+<div class="flex items-center justify-between p-4 hover:bg-surface-container-low transition-colors active:bg-surface-variant cursor-pointer">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="lock">lock</span>
+</div>
+<div>
+<p class="font-body-md text-body-md-mobile font-semibold">قفل التطبيق</p>
+<p class="font-label-sm text-label-sm-mobile text-on-surface-variant">تأمين باستخدام رمز PIN</p>
+</div>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-surface-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary-container"></div>
+</label>
+</div>
+</div>
+</section>
+<!-- Appearance Section -->
+<section>
+<h2 class="font-label-md text-label-md-mobile text-on-surface-variant mb-3 px-2">المظهر</h2>
+<div class="bg-surface-container-lowest rounded-xl shadow-[0_2px_8px_0_rgba(0,0,0,0.05)] overflow-hidden">
+<div class="flex items-center justify-between p-4 hover:bg-surface-container-low transition-colors active:bg-surface-variant cursor-pointer">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="dark_mode">dark_mode</span>
+</div>
+<div>
+<p class="font-body-md text-body-md-mobile font-semibold">الوضع الليلي</p>
+<p class="font-label-sm text-label-sm-mobile text-on-surface-variant">مغلق</p>
+</div>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-surface-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary-container"></div>
+</label>
+</div>
+</div>
+</section>
+<!-- Data Section -->
+<section>
+<h2 class="font-label-md text-label-md-mobile text-on-surface-variant mb-3 px-2">البيانات</h2>
+<div class="bg-surface-container-lowest rounded-xl shadow-[0_2px_8px_0_rgba(0,0,0,0.05)] overflow-hidden">
+<div class="flex items-center justify-between p-4 border-b border-surface-variant hover:bg-surface-container-low transition-colors active:bg-surface-variant cursor-pointer">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="upload">upload</span>
+</div>
+<div>
+<p class="font-body-md text-body-md-mobile font-semibold">تصدير البيانات</p>
+<p class="font-label-sm text-label-sm-mobile text-on-surface-variant">تصدير إلى CSV / Excel</p>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between p-4 border-b border-surface-variant hover:bg-surface-container-low transition-colors active:bg-surface-variant cursor-pointer">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="download">download</span>
+</div>
+<div>
+<p class="font-body-md text-body-md-mobile font-semibold">استيراد البيانات</p>
+<p class="font-label-sm text-label-sm-mobile text-on-surface-variant">استعادة من ملف نسخ احتياطي</p>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between p-4 hover:bg-error-container transition-colors active:bg-surface-variant cursor-pointer text-error">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-error-container flex items-center justify-center text-error">
+<span class="material-symbols-outlined" data-icon="delete_forever">delete_forever</span>
+</div>
+<div>
+<p class="font-body-md text-body-md-mobile font-semibold">مسح جميع البيانات</p>
+<p class="font-label-sm text-label-sm-mobile text-on-error-container">حذف جميع السجلات بشكل دائم</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- About Section -->
+<section class="text-center pt-8 pb-4">
+<h1 class="font-display-lg text-display-lg-mobile text-primary font-bold tracking-tight">مصاريفي</h1>
+<p class="font-label-sm text-label-sm-mobile text-on-surface-variant mt-2">إصدار 1.0</p>
+<p class="font-label-sm text-label-sm-mobile text-on-surface-variant mt-1">المطور: صدام حسين المطر</p>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 rounded-t-xl bg-surface-container dark:bg-surface-container shadow-[0_-2px_8px_0_rgba(0,0,0,0.05)] shadow-md flex flex-row-reverse justify-around items-center h-16 px-2 w-full">
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-high ripple-effect transition-transform duration-150 active:scale-90 p-2 rounded-xl" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="home" style="font-variation-settings: 'FILL' 0;">home</span>
+<span class="font-label-sm text-label-sm-mobile">الرئيسية</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-high ripple-effect transition-transform duration-150 active:scale-90 p-2 rounded-xl" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="account_balance_wallet" style="font-variation-settings: 'FILL' 0;">account_balance_wallet</span>
+<span class="font-label-sm text-label-sm-mobile">مصاريفي</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-high ripple-effect transition-transform duration-150 active:scale-90 p-2 rounded-xl" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="insights" style="font-variation-settings: 'FILL' 0;">insights</span>
+<span class="font-label-sm text-label-sm-mobile">الإحصائيات</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-full px-5 py-1 hover:bg-surface-container-high ripple-effect transition-transform duration-150 active:scale-90" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="settings" style="font-variation-settings: 'FILL' 1;">settings</span>
+<span class="font-label-sm text-label-sm-mobile">الإعدادات</span>
+</a>
+</nav>
+</body></html>

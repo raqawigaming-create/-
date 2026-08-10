@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+
+<html class="light" dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>مصاريفي - الرئيسية</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-container": "#003d88",
+                        "primary": "#006e2f",
+                        "secondary-fixed": "#ffdad7",
+                        "surface-container": "#e5eeff",
+                        "on-surface": "#0b1c30",
+                        "on-tertiary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "on-background": "#0b1c30",
+                        "on-secondary": "#ffffff",
+                        "on-surface-variant": "#3d4a3d",
+                        "outline": "#6d7b6c",
+                        "surface-tint": "#006e2f",
+                        "on-secondary-container": "#fffbff",
+                        "inverse-on-surface": "#eaf1ff",
+                        "surface-container-highest": "#d3e4fe",
+                        "primary-fixed": "#6bff8f",
+                        "on-error-container": "#93000a",
+                        "error-container": "#ffdad6",
+                        "outline-variant": "#bccbb9",
+                        "surface-container-low": "#eff4ff",
+                        "surface-bright": "#f8f9ff",
+                        "on-error": "#ffffff",
+                        "on-tertiary-fixed-variant": "#004395",
+                        "primary-container": "#22c55e",
+                        "on-tertiary-fixed": "#001a42",
+                        "inverse-surface": "#213145",
+                        "tertiary-container": "#82abff",
+                        "on-secondary-fixed-variant": "#930013",
+                        "secondary-fixed-dim": "#ffb3ad",
+                        "on-secondary-fixed": "#410004",
+                        "surface-container-high": "#dce9ff",
+                        "on-primary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-fixed": "#d8e2ff",
+                        "on-primary-fixed": "#002109",
+                        "tertiary": "#005ac2",
+                        "on-primary-fixed-variant": "#005321",
+                        "surface-dim": "#cbdbf5",
+                        "primary-fixed-dim": "#4ae176",
+                        "secondary": "#b61722",
+                        "surface": "#f8f9ff",
+                        "tertiary-fixed-dim": "#adc6ff",
+                        "secondary-container": "#da3437",
+                        "surface-variant": "#d3e4fe",
+                        "background": "#f8f9ff",
+                        "inverse-primary": "#4ae176",
+                        "on-primary-container": "#004b1e"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "16px",
+                        "card-padding": "16px",
+                        "stack-gap": "12px",
+                        "unit": "4px",
+                        "container-margin": "20px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Plus Jakarta Sans"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "headline-md": ["Plus Jakarta Sans"],
+                        "label-sm": ["Plus Jakarta Sans"],
+                        "label-md": ["Plus Jakarta Sans"],
+                        "body-md": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["36px", { "lineHeight": "44px", "fontWeight": "700" }],
+                        "headline-lg": ["28px", { "lineHeight": "36px", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "fontWeight": "500" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .filled-icon { font-variation-settings: 'FILL' 1; }
+        .hide-scroll::-webkit-scrollbar { display: none; }
+        .hide-scroll { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background antialiased min-h-screen flex flex-col md:flex-row pb-20 md:pb-0">
+<!-- Web Side Nav (Hidden on Mobile) -->
+<nav class="hidden md:flex flex-col w-64 bg-surface-container border-l border-surface-variant h-screen fixed right-0 z-40 p-container-margin pt-24 shadow-md">
+<div class="flex flex-col gap-4">
+<a class="flex items-center gap-4 bg-primary-container text-on-primary-container p-3 rounded-lg transition-colors hover:bg-surface-container-high ripple-effect transition-transform duration-150 active:scale-95" href="#">
+<span class="material-symbols-outlined filled-icon">home</span>
+<span class="font-body-md text-body-md">الرئيسية</span>
+</a>
+<a class="flex items-center gap-4 text-on-surface-variant p-3 rounded-lg transition-colors hover:bg-surface-container-low ripple-effect transition-transform duration-150 active:scale-95" href="#">
+<span class="material-symbols-outlined">account_balance_wallet</span>
+<span class="font-body-md text-body-md">مصاريفي</span>
+</a>
+<a class="flex items-center gap-4 text-on-surface-variant p-3 rounded-lg transition-colors hover:bg-surface-container-low ripple-effect transition-transform duration-150 active:scale-95" href="#">
+<span class="material-symbols-outlined">insights</span>
+<span class="font-body-md text-body-md">الإحصائيات</span>
+</a>
+<a class="flex items-center gap-4 text-on-surface-variant p-3 rounded-lg transition-colors hover:bg-surface-container-low ripple-effect transition-transform duration-150 active:scale-95" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-body-md text-body-md">الإعدادات</span>
+</a>
+</div>
+</nav>
+<!-- Top App Bar -->
+<header class="bg-background dark:bg-background w-full top-0 sticky z-30 flat no shadows flex flex-row-reverse justify-between items-center px-container-margin py-unit w-full md:pr-72">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-surface-container-high flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-surface-variant">person</span>
+</div>
+<h1 class="font-headline-md text-headline-md-mobile text-primary dark:text-primary-fixed">مصاريفي</h1>
+</div>
+<button class="w-10 h-10 rounded-full flex items-center justify-center text-primary dark:text-primary-fixed hover:bg-surface-container-low transition-all duration-200 active:scale-95">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+</header>
+<!-- Main Content -->
+<main class="flex-1 w-full max-w-4xl mx-auto px-container-margin pt-4 md:pr-72 pb-24 md:pb-8 flex flex-col gap-6">
+<!-- Balance Card -->
+<div class="bg-surface rounded-xl p-card-padding shadow-[0_2px_8px_0_rgba(0,0,0,0.05)] flex flex-col gap-2 relative overflow-hidden">
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary/10 rounded-full -mt-16 -mr-16 pointer-events-none blur-2xl"></div>
+<span class="font-body-md text-body-md text-on-surface-variant z-10">الرصيد الحالي</span>
+<div class="flex items-baseline gap-2 z-10">
+<h2 class="font-display-lg text-display-lg-mobile text-primary">500,000</h2>
+<span class="font-body-md text-body-md text-primary">ل.س</span>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="grid grid-cols-2 gap-4">
+<button class="bg-primary text-on-primary py-3 px-4 rounded-lg font-label-md text-label-md flex items-center justify-center gap-2 shadow-sm transition-transform active:scale-95 hover:opacity-90">
+<span class="material-symbols-outlined text-[18px]">add</span>
+                إضافة رصيد
+            </button>
+<button class="bg-error text-on-error py-3 px-4 rounded-lg font-label-md text-label-md flex items-center justify-center gap-2 shadow-sm transition-transform active:scale-95 hover:opacity-90">
+<span class="material-symbols-outlined text-[18px]">remove</span>
+                إضافة مصروف
+            </button>
+</div>
+<!-- Recent Transactions -->
+<div class="flex flex-col gap-stack-gap">
+<div class="flex justify-between items-center mb-2">
+<h3 class="font-headline-md text-headline-md-mobile text-on-surface">آخر العمليات</h3>
+<button class="font-label-md text-label-md text-primary hover:underline">عرض الكل</button>
+</div>
+<!-- Income Item -->
+<div class="bg-surface rounded-lg p-3 shadow-[0_2px_8px_0_rgba(0,0,0,0.05)] flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined">arrow_downward</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-semibold">راتبي</span>
+<span class="font-label-sm text-label-sm-mobile text-on-surface-variant">4 أغسطس 2026</span>
+</div>
+</div>
+<div class="flex items-baseline gap-1">
+<span class="font-headline-md text-headline-md-mobile text-primary">+500,000</span>
+<span class="font-label-sm text-label-sm-mobile text-primary">ل.س</span>
+</div>
+</div>
+<!-- Expense Item -->
+<div class="bg-surface rounded-lg p-3 shadow-[0_2px_8px_0_rgba(0,0,0,0.05)] flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-error/10 flex items-center justify-center text-error shrink-0">
+<span class="material-symbols-outlined">arrow_upward</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-semibold">إيجار المنزل</span>
+<span class="font-label-sm text-label-sm-mobile text-on-surface-variant">4 أغسطس 2026</span>
+</div>
+</div>
+<div class="flex items-baseline gap-1">
+<span class="font-headline-md text-headline-md-mobile text-error">-75,000</span>
+<span class="font-label-sm text-label-sm-mobile text-error">ل.س</span>
+</div>
+</div>
+</div>
+<!-- Total Expenses Card -->
+<div class="bg-surface-variant rounded-xl p-card-padding mt-4 flex justify-between items-center shadow-[0_2px_8px_0_rgba(0,0,0,0.05)]">
+<span class="font-body-md text-body-md text-on-surface">إجمالي مصاريفي:</span>
+<div class="flex items-baseline gap-1">
+<span class="font-headline-md text-headline-md-mobile text-on-surface">75,000</span>
+<span class="font-body-md text-body-md text-on-surface">ل.س</span>
+</div>
+</div>
+</main>
+<!-- Bottom Nav Bar (Mobile Only) -->
+<nav class="md:hidden bg-surface-container dark:bg-surface-container shadow-[0_-2px_8px_0_rgba(0,0,0,0.05)] shadow-md fixed bottom-0 w-full z-50 rounded-t-xl flex flex-row-reverse justify-around items-center h-16 px-2 w-full">
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-full px-5 py-1 ripple-effect transition-transform duration-150 active:scale-90 hover:bg-surface-container-high" href="#">
+<span class="material-symbols-outlined filled-icon">home</span>
+<span class="font-label-sm text-label-sm-mobile mt-1 hidden">الرئيسية</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant ripple-effect transition-transform duration-150 active:scale-90 hover:bg-surface-container-high px-3 py-1 rounded-full" href="#">
+<span class="material-symbols-outlined">account_balance_wallet</span>
+<span class="font-label-sm text-label-sm-mobile mt-1">مصاريفي</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant ripple-effect transition-transform duration-150 active:scale-90 hover:bg-surface-container-high px-3 py-1 rounded-full" href="#">
+<span class="material-symbols-outlined">insights</span>
+<span class="font-label-sm text-label-sm-mobile mt-1">الإحصائيات</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant ripple-effect transition-transform duration-150 active:scale-90 hover:bg-surface-container-high px-3 py-1 rounded-full" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-label-sm text-label-sm-mobile mt-1">الإعدادات</span>
+</a>
+</nav>
+</body></html>
